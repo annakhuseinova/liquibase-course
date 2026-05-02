@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: liquibase-course
+  profiles:
+    active: mysql
+  datasource:
+    url: jdbc:mysql://localhost:3306/dating?useUnicode=yes&characterEncoding=UTF-8&serverTimezone=UTC
+    username: webuser
+    password: aSecretPass
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    openInView: false
+    show_sql: true
+    generate-ddl: false
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+      hibernate.cache.use_query_cache: false
+      hibernate.generate_statistics: true
+  main:
+    log-startup-info: false
