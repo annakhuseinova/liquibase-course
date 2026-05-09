@@ -64,5 +64,10 @@
                                  constraintName="FK_profiles_breeds_bre_id" referencedTableName="BREEDS"
                                  referencedColumnNames="BRE_ID"/>
     </changeSet>
+    <changeSet id="add gender column to profiles table" author="annette">
+        <addColumn tableName="PROFILES">
+            <column name="GENDER" type="char(1)"/>
+        </addColumn>
+    </changeSet>
 
 </databaseChangeLog>
